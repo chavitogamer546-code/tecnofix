@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Tecno Fix</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.png" alt="Tecno Fix" class="logo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo-fallback',textContent:'TF'}))">
+      <h1>Tecno Fix</h1>
+    </div>
+  </header>
+
+  <div id="banner" class="banner hidden" role="alert"></div>
+
+  <nav class="tabs" id="tabs">
+    <button data-view="inicio" class="active">Inicio</button>
+    <button data-view="mantenimiento">Mantenimiento</button>
+    <button data-view="ensamblaje">Ensamblaje</button>
+    <button data-view="recordatorios">Recordatorios <span id="badge" class="badge hidden">0</span></button>
+    <button data-view="camaras">Cámaras</button>
+    <button data-view="utp">Cable UTP y RJ45</button>
+    <button data-view="materiales">Materiales de red</button>
+  </nav>
+
+  <main id="app"></main>
+
+  <footer class="footer">Tecno Fix · Soporte técnico y mantenimiento</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
